@@ -1,0 +1,17 @@
+# Maven
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.classpath
+*.project
+.settings/
+
+# TestNG / Surefire output
+test-output/
+surefire-reports/
+
+# OS
+.DS_Store
